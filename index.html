@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ИМСИТ "Навигатор"</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.0.1/dist/leaflet.css"/>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+    <script src=" https://cdn.jsdelivr.net/npm/pathfinding@0.4.18/visual/lib/pathfinding-browser.min.js "></script>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<style>
+
+</style>
+
+<body>
+<div class="container">
+    <section class="wrapper">
+        <main>
+            <div class="main-container">
+                <section class="map__container">
+                    <div id="map"></div>
+                </section>
+                <section class="panel" id="control_panel">
+                    <div>
+                        <div id="marks">
+                            <button class="mark drone">дрон</button>
+                            <button class="mark usual">маршрут</button>
+                            <button class="mark usual">на исходную</button>
+                            <button class="mark usual">4</button>
+                            <button id="clear" class="mark clear">очистить</button>
+                            <div id="map_settings">
+                                <div id="map_settings_geojson">
+                                    <select id="map_settings_geojson_option">
+                                    </select>
+                                </div>
+                                <div id="map_settings_map">
+                                    <select id="map_settings_map_option">
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                    <div>
+                        <div class="actions">
+                            <h4>Действия:</h4>
+                            <div id="central_block">
+                                <button id="run">run</button>
+                                <button id="loadSave">load</button>
+                                <button id="uploadSave">upload</button>
+                            </div>
+                        </div>
+                        <div class="status" id="status">
+                            <span>Статус:</span>
+                            <p id="MarkStatus">None</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <h6>Сборная команда <span>ИМСиТ</span> «Навигатор»</h6>
+            <small>2025</small>
+        </footer>
+    </section>
+</div>
+
+</body>
+<script defer src="./src/main.js"></script>
+<script defer src="./src/utils/Calc_route.js"></script>
+<script defer src="./src/utils/run.js"></script>
+<script defer src="./src/utils/LoadMap.js"></script>
+<script defer src="./src/utils/createMapPoligons.js"></script>
+<script defer src="./src/utils/CMarker.js"></script>
+<script defer src="./src/utils/makeButtons.js"></script>
+
+</html>

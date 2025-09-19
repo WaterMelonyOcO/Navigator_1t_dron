@@ -1,0 +1,10 @@
+{
+    "map": [
+        {"name":"OpenStreatMap", "url":"https://tile.openstreetmap.org/{z}/{x}/{y}.png"}
+    ],
+    "geomap": [
+        {"name":"Moscow.geojson", "url":"/src/data/Moscow.geojson"},
+        {"name":"osm-countries", "url":"/src/data/osm-countries-0-00001.geojson"},
+        {"name":"custom-imsit", "url":"/src/data/custom-imsit.geojson"}
+    ]
+}
